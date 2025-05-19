@@ -71,6 +71,12 @@ Source: [handsontec.com](https://www.handsontec.com/dataspecs/HC-SR04-Ultrasonic
 
 Source: [handsontec.com](https://www.handsontec.com/dataspecs/HC-SR04-Ultrasonic.pdf)
 
+### Sequence Chart:
+
+![image](https://github.com/user-attachments/assets/87ba364b-7aae-4802-8fa3-574a757e6db0)
+
+Source: [handsontec.com](https://www.handsontec.com/dataspecs/HC-SR04-Ultrasonic.pdf)
+
 ## Example Code:
 
 ### Arduino Connection Schematic:
