@@ -19,7 +19,7 @@ The SX1262 module can be used to send data to other sensors or stations far from
 
 ![Heltec LoRa 32 V3 board pinout](https://heltec.org/wp-content/uploads/2023/09/pin.png)
 
-#### Pins in use
+### Pins in use
 
 The pins being used in the wrapper library are LORA_NSS, LORA_DIO1, LORA_RST, and LORA_BUSY
 
