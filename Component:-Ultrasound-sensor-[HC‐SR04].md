@@ -44,9 +44,13 @@ The HC-SR04 ultrasonic sensor has 4 pins:
 | Pin Name      | Function                     | Typical Connection        |
 |---------------|------------------------------|---------------------------|
 | VCC           | Power supply input (5V)      | 5V on Arduino             |
-| GND           | Ground                       | GND on Arduino            |
+| GND           | Ground Pin                   | GND on Arduino            |
 | TRIG          | Trigger input (send 10 µs pulse) | Digital pin           |
 | ECHO          | Echo output (pulse duration response) | Digital pin      |
+
+![image](https://github.com/user-attachments/assets/4315a513-dbc1-44b7-9edc-8a2ec5aceda4)
+
+Source: [handsontec.com](https://www.handsontec.com/dataspecs/HC-SR04-Ultrasonic.pdf)
 
 ## Specifications:
 
