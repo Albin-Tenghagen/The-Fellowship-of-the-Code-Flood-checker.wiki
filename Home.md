@@ -32,7 +32,7 @@ Collected sensor data is sent... (Details to be added)
 
 ---
 
-### 🛠 Fullstack Team
+### Fullstack Team
 
 **Members:** Albin, Sami, Zana
 
