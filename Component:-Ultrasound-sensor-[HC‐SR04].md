@@ -47,3 +47,22 @@ The HC-SR04 ultrasonic sensor has 4 pins:
 | GND           | Ground                       | GND on Arduino            |
 | TRIG          | Trigger input (send 10 µs pulse) | Digital pin           |
 | ECHO          | Echo output (pulse duration response) | Digital pin      |
+
+## Specifications:
+
+### Module specification:
+
+| Electrical Parameters | Value |
+|-----------------------|-------|
+| Operating Voltage     | 3.3Vdc ~ 5Vdc |
+| Quiescent Current     | <2mA  |
+| Operating Current     | 15mA  |
+| Operating Frequency   | 40KHz |
+| Operating Range & Accuracy | 2cm ~ 400cm ( 1in ~ 13ft) ± 3mm |
+| Sensitivity           | -65dB min |
+| Sound Pressure        | 112dB |
+| Effective Angle       | 15°   |
+| Connector             | 4-pins header with 2.54mm pitch |
+| Dimension             | 45mm  |
+
+Source: [handsontec.com](https://www.handsontec.com/dataspecs/HC-SR04-Ultrasonic.pdf)
