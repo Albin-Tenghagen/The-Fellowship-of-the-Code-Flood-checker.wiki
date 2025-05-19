@@ -8,7 +8,7 @@ The SX1262 Module is a module for broadcasting and receiving Long Range
 
 ## Example Applications
 
-The SX1262 module can be used to send data to other sensors or stations far from where the sensor is. It can supply a maximum of 22 dBm.
+The SX1262 module can be used to send data to other sensors or stations far from where the sensor is. 
 
 ## Library Features
 
@@ -22,6 +22,9 @@ The SX1262 module can be used to send data to other sensors or stations far from
 The pins being used in the wrapper library are LORA_NSS, LORA_DIO1, LORA_RST, and LORA_BUSY
 
 ## Specifications
+
+### Strength
+
 
 ### Frequencies
 
