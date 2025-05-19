@@ -77,7 +77,7 @@ void loop()
     Serial.print(", Depth in mm: ");
     Serial.println(depth_mm);
 
-    int16_t status = fellowshipLoRa::write(depth_mm);
+    int16_t status = fellowshipLoRa::write(depth_mm); // Transmit message
     if (status != RADIOLIB_ERR_NONE)
     {
         Serial.print("Unable to write to LoRa! Error "); 
