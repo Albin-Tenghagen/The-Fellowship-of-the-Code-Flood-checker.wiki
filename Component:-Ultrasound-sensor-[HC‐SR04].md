@@ -18,3 +18,32 @@ Source: [edn.com](https://www.edn.com/wp-content/uploads/2013/07/HC-SR04-datashe
 * Obstacle detection in robotics
 * Parking assist systems
 * Distance-triggered lighting or automation
+
+## Features:
+* Non-contact distance measurement using ultrasonic waves
+* Measures from 2 cm to 400 cm with high accuracy
+* Compatible with Arduino, Raspberry Pi, and other microcontrollers
+* Simple 4-pin interface (TRIG, ECHO, VCC, GND)
+* Real-time readings with microsecond resolution
+
+## Pin Layout:
+The HC-SR04 ultrasonic sensor has 4 pins:
+* VCC
+    * Provides power to the sensor’s internal circuitry.
+    * Typically connected to the 5V pin on your microcontroller.
+* GND
+    * Ground reference for the circuit.
+    * Connects to the GND pin on the microcontroller or power source.
+* TRIG
+    * Trigger input pin.
+    * Send a 10 µs HIGH pulse to initiate a distance measurement.
+* ECHO
+    * Output pin.
+    * Stays HIGH for a duration proportional to the time it takes for the ultrasonic pulse to bounce back.
+
+| Pin Name      | Function                     | Typical Connection        |
+|---------------|------------------------------|---------------------------|
+| VCC           | Power supply input (5V)      | 5V on Arduino             |
+| GND           | Ground                       | GND on Arduino            |
+| TRIG          | Trigger input (send 10 µs pulse) | Digital pin           |
+| ECHO          | Echo output (pulse duration response) | Digital pin      |
