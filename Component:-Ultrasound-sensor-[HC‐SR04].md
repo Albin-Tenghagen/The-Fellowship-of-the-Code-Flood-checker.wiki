@@ -144,8 +144,6 @@ void loop()
 
 Source: [handsontec](https://www.handsontec.com/dataspecs/HC-SR04-Ultrasonic.pdf)
 
-***
-
 ## Resources:
 * [sparkfun](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf)
 * [handsontec](https://www.handsontec.com/dataspecs/HC-SR04-Ultrasonic.pdf)
