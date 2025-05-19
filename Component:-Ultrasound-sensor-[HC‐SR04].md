@@ -84,6 +84,7 @@ Source: [handsontec](https://www.handsontec.com/dataspecs/HC-SR04-Ultrasonic.pdf
 _(Copy and paste the following code into Arduino IDE and upload to your Arduino Uno Board)_
 
 <details> <summary>Example Code: HC-SR04 with Arduino</summary>
+```
 /*==========================================================================
 // Author : Handson Technology
 // Project : HC-SR04 Ultrasonic Sensor with Arduino Uno
@@ -134,6 +135,7 @@ void loop()
 
     delay(1000);
 }
+```
 </details>
 
 Source: [handsontec](https://www.handsontec.com/dataspecs/HC-SR04-Ultrasonic.pdf)
