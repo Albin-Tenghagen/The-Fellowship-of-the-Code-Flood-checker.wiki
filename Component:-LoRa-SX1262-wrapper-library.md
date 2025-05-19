@@ -25,10 +25,12 @@ The pins being used in the wrapper library are LORA_NSS, LORA_DIO1, LORA_RST, an
 
 ### Strength
 
+It can supply a maximum of 22 dBm.
 
 ### Frequencies
 
-The wrapper initializes LoRa to use the frequency 434 but the board supports frequencies from 
+The wrapper initializes LoRa to use the frequency 434 but the board supports frequencies **from 150 MHz to 960 MHz**.
+
 ## Example Code
 
 
@@ -50,7 +52,7 @@ void setup()
 {
     Serial.begin(115200);
 
-    int16_t status = fellowshipLoRa::init();
+    int16_t status = fellowshipLoRa::init(); // Initialize LoRa with some predefined values from fellowship_lora_config.h
     if (status != RADIOLIB_ERR_NONE)
     {
         Serial.print("Unable to initialize LoRa! Error "); 
