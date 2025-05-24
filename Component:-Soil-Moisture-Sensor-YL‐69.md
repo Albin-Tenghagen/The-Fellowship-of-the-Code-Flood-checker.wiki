@@ -98,4 +98,5 @@ void loop() {
 Sorces:   
 [Last minute engineers](https://lastminuteengineers.com/soil-moisture-sensor-arduino-tutorial/)  
 [Greensense](https://greensense.github.io/Blog/2017/02/17/Arduino-Soil-Moisture-Sensor-Calibration/)  
-[Help the engineer](https://helptheengineer.com/method-for-preparation-of-dry-soil-samples-for-various-tests/)  
+[Help the engineer](https://helptheengineer.com/method-for-preparation-of-dry-soil-samples-for-various-tests/)   
+[Datasheet for YL-69](https://www.electronicoscaldas.com/datasheet/YL-69-HL-69.pdf) 
