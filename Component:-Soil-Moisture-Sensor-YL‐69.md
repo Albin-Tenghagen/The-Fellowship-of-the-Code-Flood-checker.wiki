@@ -99,4 +99,5 @@ Sorces:
 [Last minute engineers](https://lastminuteengineers.com/soil-moisture-sensor-arduino-tutorial/)  
 [Greensense](https://greensense.github.io/Blog/2017/02/17/Arduino-Soil-Moisture-Sensor-Calibration/)  
 [Help the engineer](https://helptheengineer.com/method-for-preparation-of-dry-soil-samples-for-various-tests/)   
-[Datasheet for YL-69](https://www.electronicoscaldas.com/datasheet/YL-69-HL-69.pdf) 
+[Datasheet for YL-69](https://www.electronicoscaldas.com/datasheet/YL-69-HL-69.pdf)   
+[Random nerds tutorial](https://randomnerdtutorials.com/guide-for-soil-moisture-sensor-yl-69-or-hl-69-with-the-arduino/)  
