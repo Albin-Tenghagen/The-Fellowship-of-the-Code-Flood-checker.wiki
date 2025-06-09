@@ -49,7 +49,11 @@ Turning it changes the moisture level at which DO switches between HIGH and LOW.
 The sensor consists of two parts:
 
 1. **Probe**: Inserted into the soil to measure moisture levels.
+![image](https://github.com/user-attachments/assets/6301fa21-5890-4053-9f51-0f31252f7fef)
+
 2. **Control Board**: Contains the LM393 comparator and a potentiometer to set the threshold for the digital output.
+![image](https://github.com/user-attachments/assets/46616f22-5e60-427b-8e66-6ef5ef0772f4)
+
 
 - **Analog Output (AO)**: Provides a voltage proportional to the soil moisture level. This can be read by an analog input on a microcontroller.
 - **Digital Output (DO)**: Outputs HIGH or LOW based on the threshold set by the potentiometer. When soil moisture exceeds the set threshold, the output changes state.
