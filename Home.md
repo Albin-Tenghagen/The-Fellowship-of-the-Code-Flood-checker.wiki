@@ -3,7 +3,15 @@
 **HydroGuard** is a real-time flood risk monitoring and alert system developed by *The Fellowship of the Code*. The system leverages IoT sensor technology, LoRa data transmission, a fullstack backend, and a user-friendly frontend interface to help municipalities monitor water levels and prevent flooding disasters.
 
 ---
+### MCU 1
+![MCU 1](https://github.com/Albin-Tenghagen/The-Fellowship-of-the-Code-Flood-checker/blob/dev/Documentation/Images/MCU1.jpg)
 
+---
+### MCU 2
+![MCU 2 (1/2)](https://github.com/Albin-Tenghagen/The-Fellowship-of-the-Code-Flood-checker/blob/dev/Documentation/Images/Waterpressuresensor.jpg)
+![MCU 2 (2/2)](https://github.com/Albin-Tenghagen/The-Fellowship-of-the-Code-Flood-checker/blob/dev/Documentation/Images/Waterpressuresensor1.jpg)
+
+---
 ## Overview
 
 HydroGuard gathers data from various environmental sensors, including:
